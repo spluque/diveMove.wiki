@@ -1,5 +1,5 @@
 # diveMove: Dive Analysis and Calibration
 
-## Repository News
+## [[Repository News|repository_news]]
 
-## Publications
+## [[Publications|publications]]
