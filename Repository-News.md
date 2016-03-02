@@ -1,3 +1,7 @@
+## 2016-03-02 ##
+
+New rebase to improve history readability.
+
 ## 2016-02-28 ##
 
 Major repository clean up, including rebases.  Please recreate your

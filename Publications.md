@@ -1,3 +1,9 @@
+* Krause DJ, Goebel ME, Marshall GJ, Abernathy K (2016) Summer diving
+  behaviour of leopard seals (Hydrurga leptonix) near mesopredator breeding
+  colonies at Livingston Island, Antarctic Peninsula. [Mar Mamm Sci: in press][]
+  [Mar Mamm Sci: in press]:
+  http://onlinelibrary.wiley.com/doi/10.1111/mms.12309/abstract
+
 * Thomas A, Ono K (2015) Diving Related Changes in the Blood Oxygen Stores
   of Rehabilitating Harbor Seal Pups (Phoca vitulina).  [PLoS ONE 10(6): e0128930][]
   [PLoS ONE 10(6): e0128930]: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0128930
